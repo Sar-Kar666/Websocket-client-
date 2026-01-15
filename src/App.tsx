@@ -5,8 +5,8 @@ function App() {
   const [sent,setSent]=useState("");
   const [message,setMessage]= useState([""]);
   const wsRef = useRef<WebSocket | null >(null);
-
-
+  
+//trigger the connection when the app mounts
   useEffect(()=>{
       const ws = new WebSocket("ws://localhost:8080");
       ws.onmessage=(event)=>{
